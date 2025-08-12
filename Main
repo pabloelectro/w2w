@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>W2W Video</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        background-color: #fff;
+        margin: 0;
+        padding: 0;
+    }
+    .logo {
+        margin-top: 20px;
+        max-width: 150px;
+    }
+    .video-container {
+        width: 90%;
+        max-width: 500px;
+        margin: 20px auto;
+        border: 3px solid black;
+        background-color: #000;
+    }
+    video {
+        width: 100%;
+        height: auto;
+        display: block;
+        object-fit: cover;
+    }
+    .buttons {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin: 20px auto;
+        flex-wrap: wrap;
+    }
+    .btn {
+        padding: 12px 20px;
+        background-color: #eee;
+        border: 2px solid black;
+        cursor: pointer;
+        font-size: 16px;
+        text-decoration: none;
+        color: black;
+        font-weight: bold;
+        border-radius: 5px;
+        min-width: 120px;
+    }
+    .btn:hover {
+        background-color: #ddd;
+    }
+</style>
+</head>
+<body>
+
+<!-- Logo -->
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Check_green_icon.svg/1024px-Check_green_icon.svg.png" 
+     alt="W2W" class="logo">
+
+<!-- Contenedor de video -->
+<div class="video-container">
+    <video autoplay muted playsinline loop preload="metadata">
+        <source src="https://res.cloudinary.com/dsvzlob7u/video/upload/v1754939621/w2w_1_uxvmta.mp4" type="video/mp4">
+        Tu navegador no soporta el video.
+    </video>
+</div>
+
+<!-- Botones -->
+<div class="buttons">
+    <a class="btn" href="https://wa.me/34600000000" target="_blank">WHATSAPP</a>
+    <a class="btn" href="https://t.me/tuusuario" target="_blank">TELEGRAM</a>
+    <a class="btn" href="https://midominio.com/carta" target="_blank">VER CARTA</a>
+</div>
+
+</body>
+</html>
